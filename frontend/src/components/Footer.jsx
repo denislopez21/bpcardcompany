@@ -16,11 +16,11 @@ export default function Footer({ company }) {
                         <h2 className="font-display font-black text-5xl sm:text-7xl lg:text-8xl text-white uppercase tracking-tighter leading-[0.85]">
                             Enter the
                             <br />
-                            <span className="text-zinc-500">battleground.</span>
+                            <span className="text-zinc-500">arena.</span>
                         </h2>
                         <p className="mt-8 max-w-xl text-zinc-500 font-mono-display text-sm leading-relaxed">
-                            Bo Jack Battleground — a BP Card Company production. Build the
-                            deck. Hold the line. Drop the mythic.
+                            Bo Jackson Battle Arena Cards — a BP Card Company production. Build
+                            the deck. Hold the line. Drop the mythic.
                         </p>
                     </div>
                     <div className="lg:col-span-5 grid grid-cols-2 gap-4">

@@ -84,7 +84,7 @@ export default function About({ company }) {
 
                             <div className="space-y-3 text-xs font-mono-display">
                                 {[
-                                    ["GAME", "BO JACK BATTLEGROUND"],
+                                    ["GAME", "BO JACKSON BATTLE ARENA CARDS"],
                                     ["FORMAT", "TRADING CARD GAME"],
                                     ["FACTIONS", "IRON PACK · NEON SYNDICATE"],
                                     ["CHANNELS", "WHATNOT · LINKTREE"],

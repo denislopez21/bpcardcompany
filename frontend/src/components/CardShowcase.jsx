@@ -31,7 +31,7 @@ export default function CardShowcase({ cards = [] }) {
                 <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8">
                     <SectionHeader
                         label="02 — Arsenal"
-                        title="The battleground roster."
+                        title="The arena roster."
                         subtitle="Every card belongs to a faction. Every faction has a doctrine. Choose yours."
                     />
                     <div className="flex flex-wrap gap-2">

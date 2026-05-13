@@ -81,7 +81,7 @@ export default function LiveStream({ streams = [] }) {
                                     className="font-display font-black text-2xl sm:text-3xl text-white uppercase tracking-tight"
                                 >
                                     {(live || streams[0] || {}).title ||
-                                        "BO JACK BREAK NIGHT"}
+                                        "BO JACKSON BREAK NIGHT"}
                                 </h3>
                                 <p className="mt-3 text-zinc-400 text-sm font-mono-display leading-relaxed max-w-2xl">
                                     {(live || streams[0] || {}).description ||

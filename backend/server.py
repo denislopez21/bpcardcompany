@@ -78,12 +78,12 @@ class CompanyInfo(BaseModel):
 # ---------- SEED DATA ----------
 SEED_CARDS = [
     {
-        "name": "Bo Jack, Warlord Prime",
+        "name": "Bo Jackson, Warlord Prime",
         "faction": "Iron Pack",
         "rarity": "Mythic",
         "attack": 12,
         "defense": 9,
-        "ability": "When Bo Jack enters the battleground, deal 3 damage to all enemy units. Cannot be silenced.",
+        "ability": "When Bo Jackson enters the arena, deal 3 damage to all enemy units. Cannot be silenced.",
         "flavor": "Born in the ash. Forged in the breach.",
         "image_url": "https://images.unsplash.com/photo-1535378620166-273708d44e4c?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
     },
@@ -147,7 +147,7 @@ def _now():
 def SEED_STREAMS_BUILDER():
     return [
     {
-        "title": "MIDNIGHT DROP — Bo Jack Battleground Set 02",
+        "title": "MIDNIGHT DROP — Bo Jackson Battle Arena Set 02",
         "host": "BP Card Co",
         "description": "Mythic pulls, live breaks and a surprise reveal of two unreleased cards.",
         "scheduled_at": (_now() + timedelta(hours=2)).isoformat(),
@@ -157,7 +157,7 @@ def SEED_STREAMS_BUILDER():
     {
         "title": "RIPS & RAFFLES — Iron Pack Showcase",
         "host": "BP Card Co",
-        "description": "Open boxes, win cards, drag your friends into the battleground.",
+        "description": "Open boxes, win cards, drag your friends into the arena.",
         "scheduled_at": (_now() + timedelta(days=1, hours=4)).isoformat(),
         "is_live": False,
         "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
@@ -184,7 +184,7 @@ def SEED_STREAMS_BUILDER():
 SEED_NEWS = [
     {
         "title": "Set 02: Ash & Override — Release Window Locked",
-        "excerpt": "Two new factions enter the rotation. Iron Pack reinforcements and a Neon Syndicate sub-faction join the battleground.",
+        "excerpt": "Two new factions enter the rotation. Iron Pack reinforcements and a Neon Syndicate sub-faction join the arena.",
         "body": "Set 02 introduces 84 new cards, 6 new keyword mechanics and the first ever crossover Mythic — Crimson Override.",
         "tag": "RELEASE",
         "image_url": "https://images.unsplash.com/photo-1601042879364-f3947d3f9c16?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200",
@@ -209,7 +209,7 @@ SEED_NEWS = [
     {
         "title": "Community Spotlight — The First Mythic Pull",
         "excerpt": "A first-week player pulled the rarest card in Set 01. We sent a film crew.",
-        "body": "Meet Sam. Sam pulled Bo Jack, Warlord Prime within the first hour of Set 01 going live.",
+        "body": "Meet Sam. Sam pulled Bo Jackson, Warlord Prime within the first hour of Set 01 going live.",
         "tag": "COMMUNITY",
         "image_url": "https://images.unsplash.com/photo-1624543591046-a874d7d2ae30?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200",
         "published_at": (_now() - timedelta(days=10)).isoformat(),
@@ -219,7 +219,7 @@ SEED_NEWS = [
 
 SEED_GAMEPLAY = [
     {"order": 1, "title": "BUILD YOUR PACK", "description": "Construct a 40-card deck. Mix factions or run pure — Iron Pack for grit, Neon Syndicate for tempo."},
-    {"order": 2, "title": "DEPLOY THE BATTLEGROUND", "description": "Each player starts with 25 HP and a 5-slot battleground row. The terrain shifts every 3 turns."},
+    {"order": 2, "title": "DEPLOY THE ARENA", "description": "Each player starts with 25 HP and a 5-slot arena row. The terrain shifts every 3 turns."},
     {"order": 3, "title": "DRAW, PLAY, STRIKE", "description": "Spend Power to deploy units, cast tactics, and trigger faction synergies. Power refills every turn."},
     {"order": 4, "title": "CONTROL THE LINE", "description": "Units in front rows take damage first. Master positioning to break enemy combos before they fire."},
     {"order": 5, "title": "FINISH WITH A MYTHIC", "description": "Land your finisher. Reduce your opponent to 0 HP. Earn ladder rank, loot drops, and bragging rights."},
@@ -228,8 +228,8 @@ SEED_GAMEPLAY = [
 
 COMPANY = {
     "name": "BP Card Company",
-    "tagline": "ENTER THE BATTLEGROUND.",
-    "description": "BP Card Company designs, prints, and breaks the next generation of trading cards. Bo Jack Battleground is our flagship — a tactical, faction-driven card game built for the streamers, breakers, and battle-hardened collectors of the new era.",
+    "tagline": "ENTER THE ARENA.",
+    "description": "BP Card Company designs, prints, and breaks the next generation of trading cards. Bo Jackson Battle Arena Cards is our flagship — a tactical, faction-driven card game built for the streamers, breakers, and battle-hardened collectors of the new era.",
     "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
     "linktree_url": "https://linktr.ee/fds66yrs24",
 }

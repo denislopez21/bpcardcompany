@@ -44,7 +44,7 @@ export default function Navbar({ isLive = false }) {
                             BP CARD CO
                         </span>
                         <span className="font-mono-display text-[10px] text-zinc-500 tracking-[0.2em] mt-0.5">
-                            BO JACK BATTLEGROUND
+                            BO JACKSON BATTLE ARENA
                         </span>
                     </div>
                 </a>

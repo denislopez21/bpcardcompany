@@ -47,11 +47,14 @@ export default function Hero({ isLive }) {
                             className="font-display font-black uppercase leading-[0.85] tracking-tighter text-white fade-up"
                             style={{ animationDelay: "0.15s" }}
                         >
-                            <span className="block text-5xl sm:text-7xl lg:text-[8.5rem]">
-                                BO JACK
+                            <span className="block text-5xl sm:text-7xl lg:text-[6.5rem] whitespace-nowrap">
+                                BO JACKSON
                             </span>
-                            <span className="block text-5xl sm:text-7xl lg:text-[8.5rem] mt-2 text-zinc-500">
-                                BATTLEGROUND
+                            <span className="block text-5xl sm:text-7xl lg:text-[6.5rem] mt-1 sm:mt-2 text-zinc-500 whitespace-nowrap">
+                                BATTLE ARENA
+                            </span>
+                            <span className="block text-xl sm:text-2xl lg:text-3xl mt-4 text-zinc-600 tracking-[0.4em]">
+                                CARDS
                             </span>
                         </h1>
 
