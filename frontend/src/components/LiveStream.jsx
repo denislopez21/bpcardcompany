@@ -29,8 +29,8 @@ export default function LiveStream({ streams = [] }) {
             <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
                 <SectionHeader
                     label="01 — Live Operations"
-                    title="Watch the breaks. Catch the pulls."
-                    subtitle="Every BP Card Co live stream runs on Whatnot. Live breaks, mythic chases, and surprise card reveals — week in, week out."
+                    title="Daily streams. Real giveaways."
+                    subtitle="BP Card Co goes live every day on Whatnot — card breaks, mythic chases, and free viewer giveaways. Catch a drop, win a card."
                 />
 
                 <div className="grid lg:grid-cols-12 gap-6 mt-14">
@@ -81,11 +81,11 @@ export default function LiveStream({ streams = [] }) {
                                     className="font-display font-black text-2xl sm:text-3xl text-white uppercase tracking-tight"
                                 >
                                     {(live || streams[0] || {}).title ||
-                                        "BO JACKSON BREAK NIGHT"}
+                                        "DAILY BREAK & GIVEAWAY"}
                                 </h3>
                                 <p className="mt-3 text-zinc-400 text-sm font-mono-display leading-relaxed max-w-2xl">
                                     {(live || streams[0] || {}).description ||
-                                        "Live card breaks, raffles, mythic chases and community brackets — every week on Whatnot."}
+                                        "Daily live breaks, mythic chases, and free viewer giveaways — every night on Whatnot."}
                                 </p>
                                 <a
                                     href={

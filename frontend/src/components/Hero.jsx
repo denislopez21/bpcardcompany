@@ -64,7 +64,9 @@ export default function Hero({ isLive }) {
                             style={{ animationDelay: "0.3s" }}
                         >
                             A tactical trading card game from BP Card Company. Build the deck.
-                            Hold the line. Watch every live break and reveal on Whatnot.
+                            Hold the line. We go live on Whatnot{" "}
+                            <span className="text-white">every day</span> — card breaks,
+                            mythic pulls, and viewer giveaways.
                         </p>
 
                         <div
@@ -96,9 +98,9 @@ export default function Hero({ isLive }) {
                             style={{ animationDelay: "0.6s" }}
                         >
                             {[
+                                { k: "DAILY", v: "STREAMS ON WHATNOT" },
                                 { k: "84+", v: "CARDS IN ROTATION" },
-                                { k: "06", v: "RARITY TIERS" },
-                                { k: "24/7", v: "LIVE BREAKS" },
+                                { k: "FREE", v: "VIEWER GIVEAWAYS" },
                             ].map((s, i) => (
                                 <div
                                     key={i}

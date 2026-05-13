@@ -37,7 +37,7 @@ export default function About({ company }) {
                                     Whatnot
                                 </div>
                                 <p className="mt-3 text-zinc-400 text-xs font-mono-display leading-relaxed">
-                                    Every BP Card Co live drop, break and reveal.
+                                    Daily live breaks and viewer giveaways from BP Card Co.
                                 </p>
                             </a>
                             <a
