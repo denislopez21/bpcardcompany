@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Menu, X, Radio, ExternalLink } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Menu, X } from "lucide-react";
 
 const LINKS = [
     { label: "Live", href: "#live" },
@@ -25,7 +24,7 @@ export default function Navbar({ isLive = false }) {
             data-testid="navbar"
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
                 scrolled
-                    ? "bg-black/70 backdrop-blur-xl border-b border-white/10"
+                    ? "bg-black/80 backdrop-blur-xl border-b border-white/[0.06]"
                     : "bg-transparent"
             }`}
         >
@@ -38,7 +37,7 @@ export default function Navbar({ isLive = false }) {
                     <img
                         src="/bp-logo.jpg"
                         alt="BP Card Company"
-                        className="h-10 w-10 rounded-full border border-white/15 group-hover:border-[#39FF14] transition-colors"
+                        className="h-10 w-10 rounded-full border border-white/15 group-hover:border-white/40 transition-colors"
                     />
                     <div className="hidden sm:flex flex-col leading-none">
                         <span className="font-display font-black text-sm tracking-wider text-white">
@@ -56,7 +55,7 @@ export default function Navbar({ isLive = false }) {
                             key={l.href}
                             href={l.href}
                             data-testid={`nav-link-${l.label.toLowerCase()}`}
-                            className="px-3 py-2 text-xs uppercase tracking-[0.18em] text-zinc-400 hover:text-[#39FF14] transition-colors font-mono-display"
+                            className="px-3 py-2 text-xs uppercase tracking-[0.18em] text-zinc-400 hover:text-white transition-colors font-mono-display"
                         >
                             {l.label}
                         </a>
@@ -68,26 +67,21 @@ export default function Navbar({ isLive = false }) {
                         <a
                             href="#live"
                             data-testid="navbar-live-indicator"
-                            className="flex items-center gap-2 px-3 py-1.5 border border-[#FF003C]/60 bg-[#FF003C]/10 text-[#FF003C] text-[10px] uppercase tracking-[0.2em] font-mono-display"
+                            className="flex items-center gap-2 px-3 py-1.5 border border-live bg-[#FF003C]/10 text-live text-[10px] uppercase tracking-[0.2em] font-mono-display"
                         >
-                            <span className="w-2 h-2 rounded-full bg-[#FF003C] live-dot" />
+                            <span className="w-1.5 h-1.5 rounded-full bg-live live-dot" />
                             LIVE NOW
                         </a>
                     )}
-                    <Button
-                        asChild
+                    <a
+                        href="https://www.whatnot.com/s/MVLR5SbQ"
+                        target="_blank"
+                        rel="noopener"
                         data-testid="navbar-whatnot-cta"
-                        className="bg-transparent border border-[#39FF14] text-[#39FF14] hover:bg-[#39FF14] hover:text-black rounded-none font-mono-display uppercase tracking-widest text-[11px] h-9 px-4"
+                        className="inline-flex items-center gap-2 px-4 h-9 bg-white text-black hover:bg-zinc-200 font-mono-display uppercase tracking-widest text-[11px] font-medium transition-colors"
                     >
-                        <a
-                            href="https://www.whatnot.com/s/MVLR5SbQ"
-                            target="_blank"
-                            rel="noreferrer"
-                        >
-                            <Radio className="h-3.5 w-3.5 mr-2" />
-                            Whatnot
-                        </a>
-                    </Button>
+                        Whatnot
+                    </a>
                 </div>
 
                 <button
@@ -103,7 +97,7 @@ export default function Navbar({ isLive = false }) {
             {open && (
                 <div
                     data-testid="navbar-mobile-menu"
-                    className="md:hidden border-t border-white/10 bg-black/95 backdrop-blur-xl"
+                    className="md:hidden border-t border-white/[0.06] bg-black/95 backdrop-blur-xl"
                 >
                     <div className="px-6 py-5 flex flex-col gap-1">
                         {LINKS.map((l) => (
@@ -112,7 +106,7 @@ export default function Navbar({ isLive = false }) {
                                 href={l.href}
                                 onClick={() => setOpen(false)}
                                 data-testid={`nav-mobile-${l.label.toLowerCase()}`}
-                                className="py-3 text-sm uppercase tracking-[0.2em] text-zinc-300 hover:text-[#39FF14] font-mono-display border-b border-white/5"
+                                className="py-3 text-sm uppercase tracking-[0.2em] text-zinc-300 hover:text-white font-mono-display border-b border-white/5"
                             >
                                 {l.label}
                             </a>
@@ -120,13 +114,11 @@ export default function Navbar({ isLive = false }) {
                         <a
                             href="https://www.whatnot.com/s/MVLR5SbQ"
                             target="_blank"
-                            rel="noreferrer"
+                            rel="noopener"
                             data-testid="navbar-mobile-whatnot"
-                            className="mt-4 flex items-center justify-center gap-2 py-3 border border-[#39FF14] text-[#39FF14] hover:bg-[#39FF14] hover:text-black text-xs uppercase tracking-[0.25em] font-mono-display"
+                            className="mt-4 flex items-center justify-center py-3 bg-white text-black hover:bg-zinc-200 text-xs uppercase tracking-[0.25em] font-mono-display"
                         >
-                            <Radio className="h-4 w-4" />
                             Watch on Whatnot
-                            <ExternalLink className="h-3.5 w-3.5" />
                         </a>
                     </div>
                 </div>

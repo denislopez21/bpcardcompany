@@ -1,5 +1,5 @@
 import React from "react";
-import { Radio, Calendar, ExternalLink, ChevronRight } from "lucide-react";
+import { Calendar, ArrowUpRight, ChevronRight } from "lucide-react";
 
 function formatStreamTime(iso) {
     try {
@@ -24,13 +24,13 @@ export default function LiveStream({ streams = [] }) {
         <section
             id="live"
             data-testid="live-section"
-            className="relative py-28 sm:py-36 border-t border-white/5"
+            className="relative py-28 sm:py-36 border-t border-white/5 bg-black"
         >
             <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
                 <SectionHeader
-                    label="// 01 — Live Operations"
-                    title="WATCH. PULL. CONQUER."
-                    subtitle="Catch every live break and reveal stream on Whatnot. Tune in for mythic pulls, community matches, and surprise card drops."
+                    label="01 — Live Operations"
+                    title="Watch the breaks. Catch the pulls."
+                    subtitle="Every BP Card Co live stream runs on Whatnot. Live breaks, mythic chases, and surprise card reveals — week in, week out."
                 />
 
                 <div className="grid lg:grid-cols-12 gap-6 mt-14">
@@ -39,30 +39,27 @@ export default function LiveStream({ streams = [] }) {
                         <div
                             data-testid="live-featured"
                             className={`relative border ${
-                                live
-                                    ? "border-[#FF003C]/60 neon-border-red"
-                                    : "border-white/10"
-                            } bg-[#0A0E17] overflow-hidden clip-tactical`}
+                                live ? "border-live" : "border-white/10"
+                            } bg-[#0a0a0a] overflow-hidden`}
                         >
                             <div className="relative aspect-[16/10]">
                                 <img
                                     src="https://images.unsplash.com/photo-1542751371-adc38448a05e?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600"
                                     alt="Live stream preview"
-                                    className="w-full h-full object-cover opacity-70"
+                                    className="w-full h-full object-cover opacity-50 grayscale"
                                 />
-                                <div className="absolute inset-0 bg-gradient-to-t from-[#0A0E17] via-[#0A0E17]/40 to-transparent" />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent" />
                                 <div className="absolute top-5 left-5 flex items-center gap-2">
                                     {live ? (
                                         <span
                                             data-testid="live-badge"
-                                            className="flex items-center gap-2 px-3 py-1.5 bg-[#FF003C] text-white text-[10px] font-mono-display uppercase tracking-[0.3em] live-dot"
+                                            className="flex items-center gap-2 px-3 py-1.5 bg-live text-white text-[10px] font-mono-display uppercase tracking-[0.3em] live-dot"
                                         >
                                             <span className="w-1.5 h-1.5 bg-white rounded-full" />
                                             LIVE NOW
                                         </span>
                                     ) : (
                                         <span className="flex items-center gap-2 px-3 py-1.5 border border-white/20 bg-black/60 text-zinc-300 text-[10px] font-mono-display uppercase tracking-[0.3em]">
-                                            <span className="w-1.5 h-1.5 bg-[#39FF14] rounded-full" />
                                             UPCOMING
                                         </span>
                                     )}
@@ -96,13 +93,12 @@ export default function LiveStream({ streams = [] }) {
                                         "https://www.whatnot.com/s/MVLR5SbQ"
                                     }
                                     target="_blank"
-                                    rel="noreferrer"
+                                    rel="noopener"
                                     data-testid="live-cta"
-                                    className="mt-6 inline-flex items-center gap-3 px-6 py-3.5 bg-[#39FF14] text-black font-mono-display text-xs uppercase tracking-[0.3em] font-semibold hover:bg-white transition-colors"
+                                    className="mt-6 inline-flex items-center gap-3 px-6 h-12 bg-white text-black font-mono-display text-xs uppercase tracking-[0.3em] font-medium hover:bg-zinc-200 transition-colors"
                                 >
-                                    <Radio className="h-4 w-4" />
                                     {live ? "Join the Stream" : "Open Whatnot"}
-                                    <ExternalLink className="h-3.5 w-3.5" />
+                                    <ArrowUpRight className="h-3.5 w-3.5" />
                                 </a>
                             </div>
                         </div>
@@ -110,14 +106,14 @@ export default function LiveStream({ streams = [] }) {
 
                     {/* Schedule */}
                     <div className="lg:col-span-5">
-                        <div className="border border-white/10 bg-[#0A0E17] clip-tactical h-full">
+                        <div className="border border-white/10 bg-[#0a0a0a] h-full">
                             <div className="flex items-center justify-between px-6 pt-6">
-                                <div className="flex items-center gap-2 text-[10px] font-mono-display tracking-[0.3em] text-[#39FF14] uppercase">
+                                <div className="flex items-center gap-2 text-[10px] font-mono-display tracking-[0.3em] text-zinc-300 uppercase">
                                     <Calendar className="h-3.5 w-3.5" />
                                     Stream Schedule
                                 </div>
-                                <span className="text-[10px] font-mono-display text-zinc-500">
-                                    UTC-LOCAL
+                                <span className="text-[10px] font-mono-display text-zinc-600">
+                                    LOCAL TIME
                                 </span>
                             </div>
                             <div className="mt-5 divide-y divide-white/5">
@@ -131,11 +127,11 @@ export default function LiveStream({ streams = [] }) {
                                         key={s.id}
                                         href={s.whatnot_url}
                                         target="_blank"
-                                        rel="noreferrer"
+                                        rel="noopener"
                                         data-testid={`stream-row-${i}`}
                                         className="group flex items-center gap-4 px-6 py-5 hover:bg-white/[0.02] transition-colors"
                                     >
-                                        <div className="font-display font-black text-2xl text-[#39FF14] w-10">
+                                        <div className="font-display font-black text-2xl text-white/80 w-10">
                                             {String(i + 1).padStart(2, "0")}
                                         </div>
                                         <div className="flex-1 min-w-0">
@@ -146,7 +142,7 @@ export default function LiveStream({ streams = [] }) {
                                                 {s.title}
                                             </div>
                                         </div>
-                                        <ChevronRight className="h-4 w-4 text-zinc-600 group-hover:text-[#39FF14] group-hover:translate-x-1 transition-all" />
+                                        <ChevronRight className="h-4 w-4 text-zinc-700 group-hover:text-white group-hover:translate-x-1 transition-all" />
                                     </a>
                                 ))}
                             </div>
@@ -154,12 +150,12 @@ export default function LiveStream({ streams = [] }) {
                                 <a
                                     href="https://www.whatnot.com/s/MVLR5SbQ"
                                     target="_blank"
-                                    rel="noreferrer"
+                                    rel="noopener"
                                     data-testid="schedule-follow-cta"
-                                    className="flex items-center justify-center gap-2 w-full py-3 border border-white/15 text-zinc-300 hover:border-[#39FF14] hover:text-[#39FF14] text-[11px] uppercase tracking-[0.3em] font-mono-display transition-colors"
+                                    className="flex items-center justify-center gap-2 w-full h-11 border border-white/15 text-zinc-300 hover:border-white/40 hover:text-white text-[11px] uppercase tracking-[0.3em] font-mono-display transition-colors"
                                 >
                                     Follow on Whatnot for Alerts
-                                    <ExternalLink className="h-3.5 w-3.5" />
+                                    <ArrowUpRight className="h-3.5 w-3.5" />
                                 </a>
                             </div>
                         </div>
@@ -174,12 +170,12 @@ function SectionHeader({ label, title, subtitle }) {
     return (
         <div className="max-w-3xl">
             <div className="flex items-center gap-3 mb-5">
-                <span className="h-px w-10 bg-[#39FF14]" />
-                <span className="text-[10px] font-mono-display tracking-[0.4em] text-[#39FF14] uppercase">
+                <span className="h-px w-10 bg-white/40" />
+                <span className="text-[10px] font-mono-display tracking-[0.4em] text-zinc-400 uppercase">
                     {label}
                 </span>
             </div>
-            <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl text-white uppercase tracking-tight">
+            <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl text-white uppercase tracking-tight leading-[0.95]">
                 {title}
             </h2>
             {subtitle && (

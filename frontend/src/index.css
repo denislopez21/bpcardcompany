@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;800;900&family=IBM+Plex+Mono:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=IBM+Plex+Mono:wght@300;400;500;600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -8,29 +8,29 @@
     :root {
         --background: 0 0% 2%;
         --foreground: 0 0% 98%;
-        --card: 220 30% 6%;
+        --card: 0 0% 4%;
         --card-foreground: 0 0% 98%;
-        --popover: 220 30% 6%;
+        --popover: 0 0% 4%;
         --popover-foreground: 0 0% 98%;
-        --primary: 110 100% 54%;
+        --primary: 0 0% 98%;
         --primary-foreground: 0 0% 5%;
-        --secondary: 220 20% 10%;
+        --secondary: 0 0% 8%;
         --secondary-foreground: 0 0% 98%;
-        --muted: 220 15% 12%;
+        --muted: 0 0% 10%;
         --muted-foreground: 240 5% 65%;
-        --accent: 348 100% 50%;
+        --accent: 0 0% 12%;
         --accent-foreground: 0 0% 98%;
         --destructive: 348 100% 50%;
         --destructive-foreground: 0 0% 98%;
         --border: 240 5% 14%;
-        --input: 220 15% 14%;
-        --ring: 110 100% 54%;
-        --radius: 0.25rem;
+        --input: 0 0% 10%;
+        --ring: 0 0% 70%;
+        --radius: 0.125rem;
     }
 }
 
 html, body, #root {
-    background: #050505;
+    background: #000000;
     color: #FFFFFF;
     min-height: 100%;
 }
@@ -40,90 +40,53 @@ body {
     font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-color: #050505;
-    background-image:
-        radial-gradient(circle at 20% 10%, rgba(57, 255, 20, 0.06), transparent 40%),
-        radial-gradient(circle at 80% 60%, rgba(255, 0, 60, 0.05), transparent 45%);
-    background-attachment: fixed;
+    background-color: #000000;
 }
 
 ::selection {
-    background: #39FF14;
-    color: #050505;
+    background: #FFFFFF;
+    color: #000000;
 }
 
-::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: #050505; }
-::-webkit-scrollbar-thumb { background: #1a1a1a; border-left: 1px solid #39FF14; }
-::-webkit-scrollbar-thumb:hover { background: #39FF14; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #000; }
+::-webkit-scrollbar-thumb { background: #1a1a1a; }
+::-webkit-scrollbar-thumb:hover { background: #333; }
 
 .font-display { font-family: 'Unbounded', sans-serif; letter-spacing: -0.02em; }
 .font-mono-display { font-family: 'IBM Plex Mono', monospace; }
 
-.bg-tactical-grid {
-    background-image:
-        linear-gradient(rgba(57, 255, 20, 0.06) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(57, 255, 20, 0.06) 1px, transparent 1px);
-    background-size: 48px 48px;
-}
-
-.bg-scanlines {
-    background-image: repeating-linear-gradient(
-        0deg,
-        rgba(255, 255, 255, 0.02) 0px,
-        rgba(255, 255, 255, 0.02) 1px,
-        transparent 1px,
-        transparent 3px
-    );
-}
-
-.bg-noise {
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.4 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
-.neon-text-green { color: #39FF14; text-shadow: 0 0 8px rgba(57,255,20,0.6), 0 0 24px rgba(57,255,20,0.25); }
-.neon-text-red { color: #FF003C; text-shadow: 0 0 8px rgba(255,0,60,0.6), 0 0 24px rgba(255,0,60,0.25); }
-.neon-border-green { box-shadow: 0 0 0 1px rgba(57,255,20,0.6), 0 0 24px rgba(57,255,20,0.12); }
-.neon-border-red { box-shadow: 0 0 0 1px rgba(255,0,60,0.6), 0 0 24px rgba(255,0,60,0.12); }
+/* Live red — kept ONLY for live-now signaling, used very sparingly */
+.text-live { color: #FF003C; }
+.bg-live { background-color: #FF003C; }
+.border-live { border-color: rgba(255, 0, 60, 0.6); }
 
 @keyframes live-pulse {
-    0%, 100% { box-shadow: 0 0 0 0 rgba(255, 0, 60, 0.7); }
-    50% { box-shadow: 0 0 0 14px rgba(255, 0, 60, 0); }
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255, 0, 60, 0.55); }
+    50% { box-shadow: 0 0 0 10px rgba(255, 0, 60, 0); }
 }
-.live-dot { animation: live-pulse 1.4s infinite; }
-
-@keyframes flicker {
-    0%, 100% { opacity: 1; }
-    45% { opacity: 1; }
-    50% { opacity: 0.55; }
-    55% { opacity: 1; }
-}
-.flicker { animation: flicker 4.5s infinite; }
-
-@keyframes marquee {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-}
-.marquee-track { animation: marquee 38s linear infinite; }
+.live-dot { animation: live-pulse 1.6s infinite; }
 
 @keyframes fade-up {
-    0% { opacity: 0; transform: translateY(24px); }
+    0% { opacity: 0; transform: translateY(20px); }
     100% { opacity: 1; transform: translateY(0); }
 }
 .fade-up { animation: fade-up 0.8s ease forwards; }
 
-.card-3d { transform-style: preserve-3d; transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.card-3d:hover { transform: perspective(900px) rotateX(5deg) rotateY(-7deg) translateY(-6px); }
+@keyframes fade-in {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+.fade-in { animation: fade-in 1.2s ease forwards; }
 
-.clip-tactical {
-    clip-path: polygon(
-        14px 0,
-        100% 0,
-        100% calc(100% - 14px),
-        calc(100% - 14px) 100%,
-        0 100%,
-        0 14px
-    );
+/* Subtle hover lift for cards */
+.lift { transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.3s; }
+.lift:hover { transform: translateY(-4px); }
+
+/* Very subtle dot grid texture */
+.bg-dots {
+    background-image: radial-gradient(rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 32px 32px;
 }
 
 .no-x-scroll { overflow-x: hidden; }
