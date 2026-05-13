@@ -151,7 +151,7 @@ def SEED_STREAMS_BUILDER():
         "host": "BP Card Co",
         "description": "Mythic pulls, live breaks and a surprise reveal of two unreleased cards.",
         "scheduled_at": (_now() + timedelta(hours=2)).isoformat(),
-        "is_live": True,
+        "is_live": False,
         "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
     },
     {
