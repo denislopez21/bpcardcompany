@@ -1,0 +1,80 @@
+{
+  "project_info": {
+    "name": "Bo Jack Battleground",
+    "company": "BP Card Company",
+    "theme": "Dark battleground/military + Cyberpunk neon",
+    "archetype": "Archetype 7 (Electric & Neon) paired with Dark Tactical patterns"
+  },
+  "typography": {
+    "headings": {
+      "font": "Unbounded",
+      "classes": "font-black tracking-tighter uppercase",
+      "import_url": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&display=swap"
+    },
+    "body": {
+      "font": "IBM Plex Mono",
+      "classes": "font-normal leading-relaxed text-zinc-400",
+      "import_url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    }
+  },
+  "colors": {
+    "background_base": "#050505",
+    "background_surface": "#0A0E17",
+    "neon_green": "#39FF14",
+    "neon_red": "#FF003C",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border_subtle": "rgba(255,255,255,0.1)"
+  },
+  "page_structure": [
+    {
+      "section": "Header",
+      "instructions": "Sticky glassmorphism nav (backdrop-blur-xl bg-black/60). Logo on left, links center, Whatnot CTA right."
+    },
+    {
+      "section": "Hero",
+      "instructions": "Massive 'BO JACK BATTLEGROUND' text. Dark overlay on hero background image. Include a floating 'Live Now' Whatnot banner if active."
+    },
+    {
+      "section": "Live Streams & Schedule",
+      "instructions": "Bento grid layout. Highlight 'Live Now' status with pulsing neon green. Embedded Whatnot schedule linking to https://www.whatnot.com/s/MVLR5SbQ"
+    },
+    {
+      "section": "Card Showcase",
+      "instructions": "3D tilt effect on cards (use framer-motion). Dark grid background. Neon glow dropshadows."
+    },
+    {
+      "section": "Gameplay & Rules",
+      "instructions": "Tactical UI style steps. Monospace numbering, terminal-like text."
+    },
+    {
+      "section": "News & Updates",
+      "instructions": "Minimalist dark cards with subtle neon borders on hover."
+    },
+    {
+      "section": "About & Community",
+      "instructions": "Linktree (https://linktr.ee/fds66yrs24) and Whatnot deep links. Use military stencil/tactical accents."
+    },
+    {
+      "section": "Footer",
+      "instructions": "Heavy padding (py-24), high contrast. Display all social and community links prominently."
+    }
+  ],
+  "components_and_styles": {
+    "buttons": "Tactical style: transparent bg, 1px neon border, monospace text. Hover fills bg with neon and turns text black.",
+    "cards": "bg-[#0A0E17] border border-white/10. Hover: border-neon_green shadow-[0_0_15px_rgba(57,255,20,0.3)].",
+    "grids": "Mode B 'Control Room' grid for schedule and data. Mode A 'Tetris' for card showcase."
+  },
+  "media_urls": {
+    "hero_bg": "https://images.unsplash.com/photo-1601042879364-f3947d3f9c16?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxjeWJlcnB1bmslMjBuZW9uJTIwY2l0eSUyMGRhcmt8ZW58MHx8fHwxNzc4NzA0MzUxfDA&ixlib=rb-4.1.0&q=85",
+    "tactical_texture": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxtaWxpdGFyeSUyMHRhY3RpY2FsJTIwdGV4dHVyZSUyMGRhcmt8ZW58MHx8fHwxNzc4NzA0MzUxfDA&ixlib=rb-4.1.0&q=85",
+    "card_1": "https://images.unsplash.com/photo-1535378620166-273708d44e4c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwcm9ib3QlMjBkYXJrfGVufDB8fHx8MTc3ODcwNDM1MXww&ixlib=rb-4.1.0&q=85",
+    "card_2": "https://images.unsplash.com/photo-1677212004257-103cfa6b59d0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwcm9ib3QlMjBkYXJrfGVufDB8fHx8MTc3ODcwNDM1MXww&ixlib=rb-4.1.0&q=85",
+    "card_3": "https://images.unsplash.com/photo-1624543591046-a874d7d2ae30?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwxfHxwbGF5aW5nJTIwdHJhZGluZyUyMGNhcmRzJTIwZGFya3xlbnwwfHx8fDE3Nzg3MDQzMjh8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "social_links": {
+    "whatnot": "https://www.whatnot.com/s/MVLR5SbQ",
+    "linktree": "https://linktr.ee/fds66yrs24"
+  },
+  "testing_requirements": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case format describing its role."
+}
