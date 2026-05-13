@@ -152,7 +152,7 @@ def SEED_STREAMS_BUILDER():
         "description": "Mythic pulls, live breaks and a surprise reveal of two unreleased cards.",
         "scheduled_at": (_now() + timedelta(hours=2)).isoformat(),
         "is_live": True,
-        "whatnot_url": "https://www.whatnot.com/s/MVLR5SbQ",
+        "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
     },
     {
         "title": "RIPS & RAFFLES — Iron Pack Showcase",
@@ -160,7 +160,7 @@ def SEED_STREAMS_BUILDER():
         "description": "Open boxes, win cards, drag your friends into the battleground.",
         "scheduled_at": (_now() + timedelta(days=1, hours=4)).isoformat(),
         "is_live": False,
-        "whatnot_url": "https://www.whatnot.com/s/MVLR5SbQ",
+        "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
     },
     {
         "title": "NEON SYNDICATE NIGHT",
@@ -168,7 +168,7 @@ def SEED_STREAMS_BUILDER():
         "description": "Faction deep-dive. Hot pulls. Cold takes.",
         "scheduled_at": (_now() + timedelta(days=3, hours=1)).isoformat(),
         "is_live": False,
-        "whatnot_url": "https://www.whatnot.com/s/MVLR5SbQ",
+        "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
     },
     {
         "title": "WEEKEND WARFARE — Community Tournament",
@@ -176,7 +176,7 @@ def SEED_STREAMS_BUILDER():
         "description": "Live commentary on the top community matches. Prizes from BP.",
         "scheduled_at": (_now() + timedelta(days=5, hours=3)).isoformat(),
         "is_live": False,
-        "whatnot_url": "https://www.whatnot.com/s/MVLR5SbQ",
+        "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
     },
     ]
 
@@ -230,7 +230,7 @@ COMPANY = {
     "name": "BP Card Company",
     "tagline": "ENTER THE BATTLEGROUND.",
     "description": "BP Card Company designs, prints, and breaks the next generation of trading cards. Bo Jack Battleground is our flagship — a tactical, faction-driven card game built for the streamers, breakers, and battle-hardened collectors of the new era.",
-    "whatnot_url": "https://www.whatnot.com/s/MVLR5SbQ",
+    "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
     "linktree_url": "https://linktr.ee/fds66yrs24",
 }
 

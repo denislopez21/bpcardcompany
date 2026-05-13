@@ -2,7 +2,7 @@ import React from "react";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
 
 export default function Footer({ company }) {
-    const whatnot = company?.whatnot_url || "https://www.whatnot.com/s/MVLR5SbQ";
+    const whatnot = company?.whatnot_url || "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink";
     const linktree = company?.linktree_url || "https://linktr.ee/fds66yrs24";
 
     return (

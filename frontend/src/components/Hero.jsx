@@ -69,7 +69,7 @@ export default function Hero({ isLive }) {
                             style={{ animationDelay: "0.45s" }}
                         >
                             <a
-                                href="https://www.whatnot.com/s/MVLR5SbQ"
+                                href="https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink"
                                 target="_blank"
                                 rel="noopener"
                                 data-testid="hero-whatnot-btn"

@@ -74,7 +74,7 @@ export default function Navbar({ isLive = false }) {
                         </a>
                     )}
                     <a
-                        href="https://www.whatnot.com/s/MVLR5SbQ"
+                        href="https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink"
                         target="_blank"
                         rel="noopener"
                         data-testid="navbar-whatnot-cta"
@@ -112,7 +112,7 @@ export default function Navbar({ isLive = false }) {
                             </a>
                         ))}
                         <a
-                            href="https://www.whatnot.com/s/MVLR5SbQ"
+                            href="https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink"
                             target="_blank"
                             rel="noopener"
                             data-testid="navbar-mobile-whatnot"

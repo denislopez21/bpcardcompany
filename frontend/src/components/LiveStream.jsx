@@ -90,7 +90,7 @@ export default function LiveStream({ streams = [] }) {
                                 <a
                                     href={
                                         (live || streams[0] || {}).whatnot_url ||
-                                        "https://www.whatnot.com/s/MVLR5SbQ"
+                                        "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink"
                                     }
                                     target="_blank"
                                     rel="noopener"
@@ -148,7 +148,7 @@ export default function LiveStream({ streams = [] }) {
                             </div>
                             <div className="p-6 border-t border-white/5">
                                 <a
-                                    href="https://www.whatnot.com/s/MVLR5SbQ"
+                                    href="https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink"
                                     target="_blank"
                                     rel="noopener"
                                     data-testid="schedule-follow-cta"
