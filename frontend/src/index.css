@@ -91,6 +91,9 @@ body {
 
 .no-x-scroll { overflow-x: hidden; }
 
+/* Hide Emergent attribution badge */
+#emergent-badge { display: none !important; }
+
 @layer base {
     * { @apply border-border; }
     body { @apply bg-background text-foreground; }
