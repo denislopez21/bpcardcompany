@@ -29,8 +29,8 @@ export default function Hero({ isLive }) {
             </div>
 
             {/* Main content */}
-            <div className="relative z-10 max-w-[1400px] mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-32">
-                <div className="grid lg:grid-cols-12 gap-12 items-start">
+            <div className="relative z-10 max-w-[1400px] mx-auto px-5 sm:px-8 pt-12 sm:pt-24 pb-32">
+                <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
                     <div className="lg:col-span-9">
                         <div
                             className="flex items-center gap-3 mb-8 fade-up"
@@ -47,13 +47,13 @@ export default function Hero({ isLive }) {
                             className="font-display font-black uppercase leading-[0.85] tracking-tighter text-white fade-up"
                             style={{ animationDelay: "0.15s" }}
                         >
-                            <span className="block text-5xl sm:text-7xl lg:text-[6.5rem] whitespace-nowrap">
+                            <span className="block text-[2.5rem] sm:text-7xl lg:text-[6.5rem] whitespace-nowrap">
                                 BO JACKSON
                             </span>
-                            <span className="block text-5xl sm:text-7xl lg:text-[6.5rem] mt-1 sm:mt-2 text-zinc-500 whitespace-nowrap">
+                            <span className="block text-[2.5rem] sm:text-7xl lg:text-[6.5rem] mt-1 sm:mt-2 text-zinc-500 whitespace-nowrap">
                                 BATTLE ARENA
                             </span>
-                            <span className="block text-xl sm:text-2xl lg:text-3xl mt-4 text-zinc-600 tracking-[0.4em]">
+                            <span className="block text-base sm:text-2xl lg:text-3xl mt-3 sm:mt-4 text-zinc-600 tracking-[0.4em]">
                                 CARDS
                             </span>
                         </h1>
@@ -78,7 +78,7 @@ export default function Hero({ isLive }) {
                                 target="_blank"
                                 rel="noopener"
                                 data-testid="hero-whatnot-btn"
-                                className="group inline-flex items-center gap-3 px-7 h-14 bg-white text-black font-mono-display text-xs uppercase tracking-[0.3em] font-medium hover:bg-zinc-200 transition-colors"
+                                className="group inline-flex items-center justify-center gap-3 px-5 sm:px-7 h-14 bg-white text-black font-mono-display text-[11px] sm:text-xs uppercase tracking-[0.25em] sm:tracking-[0.3em] font-medium hover:bg-zinc-200 transition-colors w-full sm:w-auto"
                             >
                                 Watch Live on Whatnot
                                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
@@ -86,7 +86,7 @@ export default function Hero({ isLive }) {
                             <a
                                 href="#cards"
                                 data-testid="hero-cards-btn"
-                                className="group inline-flex items-center gap-3 px-7 h-14 border border-white/15 text-white font-mono-display text-xs uppercase tracking-[0.3em] hover:border-white/40 hover:bg-white/[0.03] transition-colors"
+                                className="group inline-flex items-center justify-center gap-3 px-5 sm:px-7 h-14 border border-white/15 text-white font-mono-display text-[11px] sm:text-xs uppercase tracking-[0.25em] sm:tracking-[0.3em] hover:border-white/40 hover:bg-white/[0.03] transition-colors w-full sm:w-auto"
                             >
                                 Explore the Cards
                             </a>
@@ -94,23 +94,23 @@ export default function Hero({ isLive }) {
 
                         {/* Stats row */}
                         <div
-                            className="mt-20 grid grid-cols-3 gap-6 max-w-2xl fade-up"
+                            className="mt-16 sm:mt-20 grid grid-cols-3 gap-3 sm:gap-6 max-w-2xl fade-up"
                             style={{ animationDelay: "0.6s" }}
                         >
                             {[
-                                { k: "DAILY", v: "STREAMS ON WHATNOT" },
-                                { k: "05", v: "DEBUT CARDS LIVE" },
-                                { k: "FREE", v: "VIEWER GIVEAWAYS" },
+                                { k: "DAILY", v: "ON WHATNOT" },
+                                { k: "05", v: "DEBUT CARDS" },
+                                { k: "FREE", v: "GIVEAWAYS" },
                             ].map((s, i) => (
                                 <div
                                     key={i}
                                     data-testid={`hero-stat-${i}`}
                                     className="border-t border-white/10 pt-4"
                                 >
-                                    <div className="font-display font-black text-3xl sm:text-4xl text-white">
+                                    <div className="font-display font-black text-2xl sm:text-3xl lg:text-4xl text-white">
                                         {s.k}
                                     </div>
-                                    <div className="text-[10px] font-mono-display tracking-[0.25em] text-zinc-500 mt-2">
+                                    <div className="text-[9px] sm:text-[10px] font-mono-display tracking-[0.2em] sm:tracking-[0.25em] text-zinc-500 mt-2">
                                         {s.v}
                                     </div>
                                 </div>
