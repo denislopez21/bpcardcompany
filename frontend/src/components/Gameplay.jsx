@@ -11,7 +11,7 @@ export default function Gameplay({ steps = [] }) {
             <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
                 <SectionHeader
                     label="03 — How to Play"
-                    title="Five steps to victory."
+                    title="How to dominate."
                     subtitle="From box to mythic finish. The rules are simple. The plays are not."
                 />
 
