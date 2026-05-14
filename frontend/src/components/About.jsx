@@ -86,7 +86,7 @@ export default function About({ company }) {
                                 {[
                                     ["GAME", "BO JACKSON BATTLE ARENA CARDS"],
                                     ["FORMAT", "TRADING CARD GAME"],
-                                    ["FACTIONS", "IRON PACK · NEON SYNDICATE"],
+                                    ["ELEMENTS", "SUPER · ICE · FIRE · STEEL"],
                                     ["CHANNELS", "WHATNOT · LINKTREE"],
                                     ["STATUS", "ACTIVE"],
                                 ].map((row, i) => (

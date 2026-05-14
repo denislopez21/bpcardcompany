@@ -1,25 +1,23 @@
 import React, { useState, useMemo } from "react";
 import { SectionHeader } from "@/components/LiveStream";
-import { Shield, Sword } from "lucide-react";
+import { Zap } from "lucide-react";
 
-const RARITY_STYLES = {
-    Common: "text-zinc-300 border-zinc-500/40",
-    Rare: "text-zinc-200 border-zinc-300/40",
-    Epic: "text-white border-white/50",
-    Legendary: "text-white border-white/70",
-    Mythic: "text-live border-live",
+const ELEMENT_STYLES = {
+    Super: "text-amber-300 border-amber-300/60",
+    Ice: "text-sky-300 border-sky-300/60",
+    Fire: "text-orange-400 border-orange-400/60",
+    Steel: "text-zinc-300 border-zinc-300/60",
+    "": "text-white border-white/40",
 };
 
 export default function CardShowcase({ cards = [] }) {
-    const factions = useMemo(() => {
-        const set = new Set(cards.map((c) => c.faction));
+    const elements = useMemo(() => {
+        const set = new Set(cards.map((c) => c.element).filter(Boolean));
         return ["ALL", ...Array.from(set)];
     }, [cards]);
 
-    const [activeFaction, setActiveFaction] = useState("ALL");
-    const filtered = cards.filter(
-        (c) => activeFaction === "ALL" || c.faction === activeFaction
-    );
+    const [active, setActive] = useState("ALL");
+    const filtered = cards.filter((c) => active === "ALL" || c.element === active);
 
     return (
         <section
@@ -32,16 +30,16 @@ export default function CardShowcase({ cards = [] }) {
                     <SectionHeader
                         label="02 — Arsenal"
                         title="The arena roster."
-                        subtitle="Every card belongs to a faction. Every faction has a doctrine. Choose yours."
+                        subtitle="Real cards from BP Card Co — debut prints, autographed inserts, and rookie power-ups. Every card has an element and a power rating."
                     />
                     <div className="flex flex-wrap gap-2">
-                        {factions.map((f) => (
+                        {elements.map((f) => (
                             <button
                                 key={f}
-                                onClick={() => setActiveFaction(f)}
-                                data-testid={`faction-filter-${f.toLowerCase().replace(/\s+/g, "-")}`}
+                                onClick={() => setActive(f)}
+                                data-testid={`element-filter-${f.toLowerCase()}`}
                                 className={`px-4 h-10 text-[10px] uppercase tracking-[0.3em] font-mono-display border transition-all ${
-                                    activeFaction === f
+                                    active === f
                                         ? "border-white bg-white text-black"
                                         : "border-white/15 text-zinc-400 hover:border-white/40 hover:text-white"
                                 }`}
@@ -63,66 +61,62 @@ export default function CardShowcase({ cards = [] }) {
 }
 
 function CardTile({ card }) {
-    const rarityClass = RARITY_STYLES[card.rarity] || RARITY_STYLES.Common;
+    const elementClass = ELEMENT_STYLES[card.element] || ELEMENT_STYLES[""];
     return (
         <div
             data-testid={`card-${card.id}`}
-            className="lift group relative bg-[#0a0a0a] border border-white/10 hover:border-white/30"
+            className="lift group relative bg-[#0a0a0a] border border-white/10 hover:border-white/30 transition-colors"
         >
-            <div className="relative aspect-[4/5] overflow-hidden">
+            {/* Full card art — preserves the printed design */}
+            <div className="relative bg-black overflow-hidden">
                 <img
                     src={card.image_url}
                     alt={card.name}
-                    className="w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500 grayscale group-hover:grayscale-0"
+                    className="w-full h-auto object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+                    loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
-
-                <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
-                    <span
-                        className={`px-2.5 py-1 text-[9px] font-mono-display uppercase tracking-[0.3em] border bg-black/60 ${rarityClass}`}
-                    >
-                        {card.rarity}
-                    </span>
-                    <span className="px-2.5 py-1 text-[9px] font-mono-display uppercase tracking-[0.3em] border border-white/15 bg-black/60 text-zinc-300">
-                        {card.faction}
-                    </span>
-                </div>
-
-                <div className="absolute bottom-0 left-0 right-0 p-5">
-                    <h3 className="font-display font-black text-xl text-white uppercase leading-tight tracking-tight">
-                        {card.name}
-                    </h3>
-                    <p className="mt-2 text-zinc-500 text-[11px] font-mono-display italic">
-                        “{card.flavor}”
-                    </p>
-                </div>
             </div>
 
-            <div className="px-5 py-4 border-t border-white/5 flex items-center justify-between">
-                <div className="flex items-center gap-5 text-xs font-mono-display">
-                    <span className="flex items-center gap-1.5 text-zinc-500">
-                        <Sword className="h-3.5 w-3.5" />
-                        <span className="text-white font-display font-bold text-lg">
-                            {card.attack}
-                        </span>
-                    </span>
-                    <span className="flex items-center gap-1.5 text-zinc-500">
-                        <Shield className="h-3.5 w-3.5" />
-                        <span className="text-white font-display font-bold text-lg">
-                            {card.defense}
-                        </span>
-                    </span>
+            <div className="p-5 border-t border-white/5">
+                <div className="flex items-start justify-between gap-4 mb-3">
+                    <div className="min-w-0">
+                        <h3 className="font-display font-black text-lg text-white uppercase leading-tight tracking-tight truncate">
+                            {card.name}
+                        </h3>
+                        {card.subtitle && (
+                            <p className="text-[10px] font-mono-display tracking-[0.2em] uppercase text-zinc-500 mt-1">
+                                {card.subtitle}
+                            </p>
+                        )}
+                    </div>
+                    <div className="shrink-0 text-right">
+                        <div className="font-display font-black text-2xl text-white leading-none">
+                            {card.power}
+                        </div>
+                        <div className="text-[9px] font-mono-display tracking-[0.3em] uppercase text-zinc-500 mt-1">
+                            POWER
+                        </div>
+                    </div>
                 </div>
-                <span className="text-[10px] font-mono-display text-zinc-600 uppercase tracking-[0.25em]">
-                    BJ-{card.id.slice(0, 4).toUpperCase()}
-                </span>
-            </div>
-            <div className="px-5 pb-5">
-                <div className="text-[10px] font-mono-display tracking-[0.25em] uppercase text-zinc-500 mb-1">
-                    Ability
+
+                <div className="flex items-center gap-2 flex-wrap mb-3">
+                    {card.element && (
+                        <span
+                            className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[9px] font-mono-display uppercase tracking-[0.3em] border bg-black/60 ${elementClass}`}
+                        >
+                            <Zap className="h-3 w-3" />
+                            {card.element}
+                        </span>
+                    )}
+                    {card.series && (
+                        <span className="px-2.5 py-1 text-[9px] font-mono-display uppercase tracking-[0.3em] border border-white/15 bg-black/60 text-zinc-300">
+                            {card.series}
+                        </span>
+                    )}
                 </div>
-                <p className="text-xs text-zinc-300 font-mono-display leading-relaxed">
-                    {card.ability}
+
+                <p className="text-xs text-zinc-400 font-mono-display leading-relaxed">
+                    {card.description}
                 </p>
             </div>
         </div>

@@ -99,7 +99,7 @@ export default function Hero({ isLive }) {
                         >
                             {[
                                 { k: "DAILY", v: "STREAMS ON WHATNOT" },
-                                { k: "84+", v: "CARDS IN ROTATION" },
+                                { k: "05", v: "DEBUT CARDS LIVE" },
                                 { k: "FREE", v: "VIEWER GIVEAWAYS" },
                             ].map((s, i) => (
                                 <div

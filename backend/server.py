@@ -28,12 +28,11 @@ class Card(BaseModel):
     model_config = ConfigDict(extra="ignore")
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
     name: str
-    faction: str
-    rarity: str  # Common, Rare, Epic, Legendary, Mythic
-    attack: int
-    defense: int
-    ability: str
-    flavor: str
+    subtitle: str = ""
+    series: str = ""
+    power: int
+    element: str = ""
+    description: str
     image_url: str
 
 
@@ -78,64 +77,49 @@ class CompanyInfo(BaseModel):
 # ---------- SEED DATA ----------
 SEED_CARDS = [
     {
-        "name": "Bo Jackson, Warlord Prime",
-        "faction": "Iron Pack",
-        "rarity": "Mythic",
-        "attack": 12,
-        "defense": 9,
-        "ability": "When Bo Jackson enters the arena, deal 3 damage to all enemy units. Cannot be silenced.",
-        "flavor": "Born in the ash. Forged in the breach.",
-        "image_url": "https://images.unsplash.com/photo-1535378620166-273708d44e4c?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+        "name": "TIGRE",
+        "subtitle": "Miguel Cabrera Unmasked",
+        "series": "Hero Unmasked Debut",
+        "power": 185,
+        "element": "Super",
+        "description": "Hero Unmasked Debut for Miguel Cabrera. Depicted with immense strength, lifting a golden tiger mask surrounded by golden electrical energy.",
+        "image_url": "/cards/tigre.png",
     },
     {
-        "name": "Vex-9 Sentinel",
-        "faction": "Neon Syndicate",
-        "rarity": "Legendary",
-        "attack": 8,
-        "defense": 11,
-        "ability": "Overclock: At the start of your turn, gain +1 ATK for each adjacent ally.",
-        "flavor": "Compliance is optional. Survival is not.",
-        "image_url": "https://images.unsplash.com/photo-1677212004257-103cfa6b59d0?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+        "name": "CAMELEON",
+        "subtitle": "Cameron Brink Debut",
+        "series": "Rookie Inspired",
+        "power": 165,
+        "element": "Ice",
+        "description": "Rookie Inspired card featuring Cameron Brink. Cryokinetic abilities — shown partially transformed into ice and wielding a large frozen shard.",
+        "image_url": "/cards/cameleon.png",
     },
     {
-        "name": "Ash Reaper",
-        "faction": "Iron Pack",
-        "rarity": "Epic",
-        "attack": 7,
-        "defense": 5,
-        "ability": "Cleave: Damage dealt by Ash Reaper hits two adjacent enemy units.",
-        "flavor": "The static remembers every fallen soldier.",
-        "image_url": "https://images.unsplash.com/photo-1624543591046-a874d7d2ae30?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+        "name": "HALO",
+        "subtitle": "Rookie Power-Up",
+        "series": "Rookie Power-Up",
+        "power": 150,
+        "element": "",
+        "description": "A blindfolded celestial figure with large glowing orange wings and a flaming halo. Rookie Power-Up card.",
+        "image_url": "/cards/halo.png",
     },
     {
-        "name": "Glitch Mantis",
-        "faction": "Neon Syndicate",
-        "rarity": "Rare",
-        "attack": 5,
-        "defense": 4,
-        "ability": "Phase Shift: Cannot be targeted by spells on the turn it is played.",
-        "flavor": "She walks between frames of the world.",
-        "image_url": "https://images.unsplash.com/photo-1535378620166-273708d44e4c?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+        "name": "BOMBEEZY",
+        "subtitle": "Emilio Estevez Debut",
+        "series": "Inspired Ink",
+        "power": 140,
+        "element": "Steel",
+        "description": "Inspired Ink series — autographed by Emilio Estevez. Wears a QUACK! hoodie and a duck-themed hat (a nod to The Mighty Ducks), carrying a long steel staff.",
+        "image_url": "/cards/bombeezy.png",
     },
     {
-        "name": "Trench Bruiser",
-        "faction": "Iron Pack",
-        "rarity": "Common",
-        "attack": 4,
-        "defense": 6,
-        "ability": "Taunt: Enemy units must attack Trench Bruiser first.",
-        "flavor": "Heavier than the rifle he carries.",
-        "image_url": "https://images.unsplash.com/photo-1677212004257-103cfa6b59d0?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
-    },
-    {
-        "name": "Crimson Override",
-        "faction": "Neon Syndicate",
-        "rarity": "Legendary",
-        "attack": 10,
-        "defense": 6,
-        "ability": "Burnout: Destroy a friendly unit to deal 8 damage to any target.",
-        "flavor": "Every signal has a price.",
-        "image_url": "https://images.unsplash.com/photo-1624543591046-a874d7d2ae30?crop=entropy&cs=srgb&fm=jpg&q=85&w=800",
+        "name": "EXTERMINABER",
+        "subtitle": "First Edition Rookie",
+        "series": "First Edition",
+        "power": 115,
+        "element": "Fire",
+        "description": "First Edition rookie. Equipped for combat with a fire-based weapon and a lantern containing a small blue dragon.",
+        "image_url": "/cards/exterminaber.png",
     },
 ]
 
@@ -272,13 +256,13 @@ async def get_company():
 
 
 @api_router.get("/cards", response_model=List[Card])
-async def get_cards(faction: Optional[str] = None, rarity: Optional[str] = None):
+async def get_cards(element: Optional[str] = None):
     query = {}
-    if faction:
-        query["faction"] = faction
-    if rarity:
-        query["rarity"] = rarity
+    if element:
+        query["element"] = element
     items = await db.cards.find(query, {"_id": 0}).to_list(200)
+    # Preserve seed order by power desc
+    items.sort(key=lambda c: c.get("power", 0), reverse=True)
     return items
 
 
