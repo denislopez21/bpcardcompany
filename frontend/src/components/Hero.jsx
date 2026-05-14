@@ -23,7 +23,6 @@ export default function Hero({ isLive }) {
             <div className="relative z-10 max-w-[1400px] mx-auto px-5 sm:px-8 mt-2">
                 <div className="flex items-center justify-between text-[10px] font-mono-display tracking-[0.3em] text-zinc-600 uppercase">
                     <span>BP CARD COMPANY</span>
-                    <span className="hidden sm:inline">EST. 2025</span>
                     <span>v1.4</span>
                 </div>
             </div>
@@ -118,48 +117,8 @@ export default function Hero({ isLive }) {
                         </div>
                     </div>
 
-                    {/* Right side: minimal status panel */}
-                    <div className="hidden lg:flex lg:col-span-3 flex-col gap-3 mt-12">
-                        <div
-                            data-testid="hero-status-panel"
-                            className="border border-white/10 bg-white/[0.02] p-6"
-                        >
-                            <div className="flex items-center justify-between mb-5">
-                                <span className="text-[10px] font-mono-display tracking-[0.3em] text-zinc-500 uppercase">
-                                    Status
-                                </span>
-                                <span
-                                    className={`text-[10px] font-mono-display tracking-[0.3em] uppercase ${
-                                        isLive ? "text-live" : "text-zinc-400"
-                                    }`}
-                                >
-                                    {isLive ? (
-                                        <span className="flex items-center gap-2">
-                                            <span className="w-1.5 h-1.5 rounded-full bg-live live-dot" />
-                                            LIVE
-                                        </span>
-                                    ) : (
-                                        "STANDBY"
-                                    )}
-                                </span>
-                            </div>
-                            <div className="space-y-4 text-[11px] font-mono-display">
-                                {[
-                                    ["NEXT DROP", isLive ? "NOW" : "SOON"],
-                                    ["LATEST SET", "SET 02"],
-                                    ["FORMAT", "TCG"],
-                                ].map((row, i) => (
-                                    <div
-                                        key={i}
-                                        className="flex items-center justify-between border-b border-white/5 pb-3"
-                                    >
-                                        <span className="text-zinc-500">{row[0]}</span>
-                                        <span className="text-white">{row[1]}</span>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-                    </div>
+                    {/* Right side spacer (kept for grid balance on desktop) */}
+                    <div className="hidden lg:block lg:col-span-3" />
                 </div>
             </div>
         </section>
