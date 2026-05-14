@@ -1,5 +1,5 @@
 import React from "react";
-import { SectionHeader } from "@/components/LiveStream";
+import SectionHeader from "@/components/SectionHeader";
 import { ArrowUpRight } from "lucide-react";
 
 export default function About({ company }) {

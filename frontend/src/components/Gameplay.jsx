@@ -1,5 +1,5 @@
 import React from "react";
-import { SectionHeader } from "@/components/LiveStream";
+import SectionHeader from "@/components/SectionHeader";
 
 export default function Gameplay({ steps = [] }) {
     return (

@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from "react";
-import { SectionHeader } from "@/components/LiveStream";
+import SectionHeader from "@/components/SectionHeader";
 import { Zap } from "lucide-react";
 
 const ELEMENT_STYLES = {

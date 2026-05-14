@@ -2,10 +2,8 @@ import React, { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 
 const LINKS = [
-    { label: "Live", href: "#live" },
     { label: "Cards", href: "#cards" },
     { label: "Gameplay", href: "#gameplay" },
-    { label: "News", href: "#news" },
     { label: "About", href: "#about" },
 ];
 
