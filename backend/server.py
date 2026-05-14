@@ -202,11 +202,11 @@ SEED_NEWS = [
 
 
 SEED_GAMEPLAY = [
-    {"order": 1, "title": "BUILD YOUR PACK", "description": "Construct a 40-card deck. Mix factions or run pure — Iron Pack for grit, Neon Syndicate for tempo."},
-    {"order": 2, "title": "DEPLOY THE ARENA", "description": "Each player starts with 25 HP and a 5-slot arena row. The terrain shifts every 3 turns."},
-    {"order": 3, "title": "DRAW, PLAY, STRIKE", "description": "Spend Power to deploy units, cast tactics, and trigger faction synergies. Power refills every turn."},
-    {"order": 4, "title": "CONTROL THE LINE", "description": "Units in front rows take damage first. Master positioning to break enemy combos before they fire."},
-    {"order": 5, "title": "FINISH WITH A MYTHIC", "description": "Land your finisher. Reduce your opponent to 0 HP. Earn ladder rank, loot drops, and bragging rights."},
+    {"order": 1, "title": "BUILD YOUR ULTIMATE ROSTER", "description": "Collect a variety of cards featuring Rookie Inspired, Hero Unmasked, or Inspired Ink legends to create your team."},
+    {"order": 2, "title": "CHECK YOUR POWER LEVELS", "description": "Identify the Power stat in the top right corner of each card — ranging from values like 115 to 185 — to determine your card's base strength."},
+    {"order": 3, "title": "MASTER THE ELEMENTS", "description": "Strategize by using your card's specific element — Ice, Fire, Steel, or Super — to gain a tactical advantage over your opponent."},
+    {"order": 4, "title": "ACTIVATE POWER-UPS", "description": "Deploy special Power-Up cards like Halo to boost your team's effectiveness during critical moments of the match."},
+    {"order": 5, "title": "DOMINATE THE BATTLE ARENA", "description": "Face off in the Bo Jackson Battle Arena. The player with the highest combined power and elemental strategy wins the round."},
 ]
 
 
