@@ -57,16 +57,6 @@ export default function Hero({ isLive }) {
                             </span>
                         </h1>
 
-                        <div
-                            className="mt-6 sm:mt-8 flex items-center gap-3 fade-up"
-                            style={{ animationDelay: "0.25s" }}
-                        >
-                            <span className="h-px w-8 bg-white/40" />
-                            <span className="font-display italic font-black text-xl sm:text-2xl text-white tracking-tight">
-                                Bo Knows.
-                            </span>
-                        </div>
-
                         <p
                             data-testid="hero-subtitle"
                             className="mt-10 max-w-2xl text-zinc-400 text-base sm:text-lg leading-relaxed font-mono-display fade-up"
