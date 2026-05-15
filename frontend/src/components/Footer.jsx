@@ -73,8 +73,9 @@ export default function Footer({ company }) {
                             <span className="text-zinc-500">arena.</span>
                         </h2>
                         <p className="mt-8 max-w-xl text-zinc-500 font-mono-display text-sm leading-relaxed">
-                            Bo Jackson Battle Arena Cards — a BP Card Company production. Build
-                            the deck. Hold the line. Drop the mythic.
+                            BoBA — Bo Jackson Battle Arena — covered live, broken, and
+                            championed by BP Card Company. Daily streams. Daily giveaways.
+                            One community.
                         </p>
                     </div>
                     <div className="lg:col-span-5 grid grid-cols-2 gap-4">

@@ -62,10 +62,11 @@ export default function Hero({ isLive }) {
                             className="mt-10 max-w-2xl text-zinc-400 text-base sm:text-lg leading-relaxed font-mono-display fade-up"
                             style={{ animationDelay: "0.3s" }}
                         >
-                            A tactical trading card game from BP Card Company. Build the deck.
-                            Hold the line. We go live on Whatnot{" "}
-                            <span className="text-white">every day</span> — card breaks,
-                            mythic pulls, and viewer giveaways.
+                            The live-streaming and breaking hub for{" "}
+                            <span className="text-white">BoBA</span> — Bo Jackson Battle
+                            Arena. We don't make the cards. We make the community
+                            around them. Daily card breaks, mythic chases, and viewer
+                            giveaways — live on Whatnot.
                         </p>
 
                         <div

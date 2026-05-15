@@ -37,7 +37,7 @@ export default function About({ company }) {
                                     Whatnot
                                 </div>
                                 <p className="mt-3 text-zinc-400 text-xs font-mono-display leading-relaxed">
-                                    Daily live breaks and viewer giveaways from BP Card Co.
+                                    Daily BoBA card breaks and viewer giveaways from BP Card Co.
                                 </p>
                             </a>
                             <a
@@ -84,8 +84,8 @@ export default function About({ company }) {
 
                             <div className="space-y-3 text-xs font-mono-display">
                                 {[
-                                    ["GAME", "BO JACKSON BATTLE ARENA CARDS"],
-                                    ["FORMAT", "TRADING CARD GAME"],
+                                    ["GAME", "BOBA · BO JACKSON BATTLE ARENA"],
+                                    ["BP CARD CO", "LIVE-STREAMING & BREAKING HUB"],
                                     ["ELEMENTS", "SUPER · ICE · FIRE · STEEL"],
                                     ["CHANNELS", "WHATNOT · LINKTREE"],
                                     ["STATUS", "ACTIVE"],

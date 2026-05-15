@@ -213,7 +213,7 @@ SEED_GAMEPLAY = [
 COMPANY = {
     "name": "BP Card Company",
     "tagline": "ENTER THE ARENA.",
-    "description": "BP Card Company designs, prints, and breaks the next generation of trading cards. Bo Jackson Battle Arena Cards is our flagship — a tactical, faction-driven card game built for the streamers, breakers, and battle-hardened collectors of the new era.",
+    "description": "BP Card Company is the live-streaming, breaking, and community hub for BoBA — Bo Jackson Battle Arena. We're not the manufacturers of the cards. We're the entertainment ecosystem built around them: daily breaks, mythic chases, and viewer giveaways — live on Whatnot.",
     "whatnot_url": "https://www.whatnot.com/user/bpcardcompany?sender_id=39141297&sharing_channel=copyLink",
     "linktree_url": "https://linktr.ee/fds66yrs24",
 }

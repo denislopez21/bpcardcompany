@@ -30,7 +30,7 @@ export default function CardShowcase({ cards = [] }) {
                     <SectionHeader
                         label="02 — Arsenal"
                         title="The arena roster."
-                        subtitle="Real cards from BP Card Co — debut prints, autographed inserts, and rookie power-ups. Every card has an element and a power rating."
+                        subtitle="Featured cards from the BoBA universe — debut prints, autographed inserts, and rookie power-ups. We don't print them, we break them — live on Whatnot, every day."
                     />
                     <div className="flex flex-wrap gap-2">
                         {elements.map((f) => (
